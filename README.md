@@ -19,4 +19,4 @@ Two things to keep in mind:
   `https://raw.githubusercontent.com/habilelabs/.github/main/profile/assets/<file>`.
 - **The hero banner is theme-aware.** `banner-dark.svg` and `banner-light.svg` are swapped by a `<picture>` element using `prefers-color-scheme`; update both together so light and dark stay in sync.
 
-A mirror of the same content lives in [habilelabs/habilelabs](https://github.com/habilelabs/habilelabs), which uses relative asset paths. If you change one, change the other.
+This repo is the single source of truth for the organization profile.
